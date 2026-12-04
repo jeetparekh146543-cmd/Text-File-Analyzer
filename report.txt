@@ -1,0 +1,38 @@
+TEXT FILE ANALYZER REPORT
+========================================
+Source file : /mnt/data/Text-File-Analyzer/sample.txt
+Generated   : 2026-12-04 18:00:06 UTC
+
+FILE STATISTICS
+Lines      : 4
+Words      : 16
+Characters : 144
+
+UNIQUE WORDS
+contact, easy, for, is, makes, powerful, processing, python, questions, simple, text, to, write
+
+WORD FREQUENCY
+python: 3
+is: 2
+easy: 1
+powerful: 1
+contact: 1
+for: 1
+questions: 1
+write: 1
+to: 1
+makes: 1
+text: 1
+processing: 1
+simple: 1
+
+TOP FIVE WORDS
+python: 3
+is: 2
+easy: 1
+powerful: 1
+contact: 1
+
+EMAIL ADDRESSES
+info@example.com
+support@example.org
